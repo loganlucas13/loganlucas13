@@ -41,6 +41,3 @@ I'm a current Senior at the [University of Illinois Chicago](https://cs.uic.edu)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=coffeescript&logoColor=white)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-
-## 📊 Some stats!
-![Logan's GitHub stats](https://github-readme-stats.vercel.app/api?username=loganlucas13&show_icons=true&theme=github_dark_dimmed&hide_rank=true)
