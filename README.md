@@ -3,7 +3,9 @@
 
 `> root beer connoisseur` 
 
-I'm a current Senior at the [University of Illinois Chicago](https://cs.uic.edu) studying Computer Science. I work primarily in Full-Stack web development, however I am interested in a wide variety of other areas, including systems development. If you have any questions, please feel free to contact me!
+I'm a current Senior at the [University of Illinois Chicago](https://cs.uic.edu) studying Computer Science. I'm currently working as a Student Frontend Developer at [AbbVie](https://abbvie.com) through the IR Academic Partnernships program. 
+
+I work primarily in Frontend and Full-Stack web development, however I am interested in a wide variety of other areas, including systems development. If you have any questions, please feel free to contact me!
 
 ## 🔗 My links!
 <table style="border: none; border-collapse: collapse;">
